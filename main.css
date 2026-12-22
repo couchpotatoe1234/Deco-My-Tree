@@ -15,23 +15,23 @@ h1 {
 
 #treeImage {
     display: block;
-    width: 300px;
-    max-width: 80vw;
+    width: 600px;
+    max-width: 160vw;
     height: auto;
 }
 
 #tree.placing {
-    outline: 3px dashed gold;
+    outline: 3px dashed rgb(77, 255, 0);
 }
 
 .outline {
-    background: transparent;
+    background: rgb(200, 139, 235);
     color: inherit;
 }
 
 .gift {
     position: absolute;
-    width: 10%;
+    width: 15%;
     transform: translate(-50%, -50%);
 }
 
@@ -51,4 +51,49 @@ body {
     font-size: min(18px);
     padding: 16px;
     min-height: 100vh;
+}
+
+#picker {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+#picker input {
+    position: absolute;
+    opacity: 0;
+}
+
+#picker img {
+    width: 100px;
+    height: 100px;
+    padding: 4px;
+    object-fit: contain;
+    border: 3px solid transparent;
+    border-radius: 12px;
+    cursor: pointer;
+}
+
+#picker input:checked + img {
+    border-color: green;
+    background: #fbbaba;
+}
+
+.box {
+    background-color: rgb(6, 67, 6);
+    min-width: 300px;
+}
+
+#writeBox label {
+  display: block;
+  margin-top: 12px;
+  margin-bottom: 4px;
+}
+
+#writeBox input[type="text"],
+#writeBox textarea {
+  display: block;
+  width: 100%;
+  max-width: 320px;
+  margin: 0 auto;
 }
